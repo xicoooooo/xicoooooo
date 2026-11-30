@@ -213,6 +213,15 @@ I'm a software developer with a **BSc in Computer Science and Engineering from I
       Fundamental AWS concepts including compute, storage, networking, databases, security, pricing, migration, monitoring, and AI/ML services.
     </td>
   </tr>
+  <tr>
+    <td width="96" align="center"><img src="https://img.shields.io/badge/IBM-052FAD?style=flat-square&logo=ibm&logoColor=white" alt="IBM" /></td>
+    <td>
+      <b>Artificial Intelligence Fundamentals</b><br />
+      <sub>IBM SkillsBuild · Certificate · November 29, 2026</sub><br /><br />
+      Foundational concepts in Artificial Intelligence, including Machine Learning, Deep Learning, Generative AI, AI Ethics, and AI career pathways.<br />
+      <a href="https://www.credly.com/badges/f73a63e5-542a-403a-a386-fc175dacbd0a">Verify credential</a>
+    </td>
+  </tr>
 </table>
 
 <br />
