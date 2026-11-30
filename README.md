@@ -28,14 +28,14 @@
 <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
 ## 👋 About Me
 
-I'm a software developer with a **BSc in Computer Science and Engineering from ISEL**, about to start an **MSc in Computer Engineering and Web Technologies**. I enjoy taking a product from the data model to the interface, and I've shipped work across **web, mobile, desktop, APIs, databases, and cloud-based applications**.
+I'm a software developer with a **BSc in Computer Science and Engineering** from @ISEL, and attending the **MSc in Computer Engineering and Web Technologies** in @UTAD. I enjoy taking a product from the data model to the interface, and I've shipped work across **web, mobile, desktop, APIs, databases, and cloud-based applications**.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h4>🎓 Education</h4>
       <b>BSc</b> · Computer Science and Engineering, ISEL<br />
-      <b>MSc</b> · Computer Engineering and Web Technologies <i>(incoming)</i>
+      <b>MSc</b> · Computer Engineering and Web Technologies, UTAD</i>
     </td>
     <td width="50%" valign="top">
       <h4>🧠 Foundations</h4>
