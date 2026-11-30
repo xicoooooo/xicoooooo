@@ -70,6 +70,18 @@ I'm a software developer with a **BSc in Computer Science and Engineering** from
       </p>
     </td>
   </tr>
+    <tr>
+    <td colspan="2" valign="top">
+      <h3>🃏 Banca</h3>
+      <p>Multi-game social casino with virtual chips, featuring Texas Hold’em, blackjack, and roulette. MCP-powered AI agents play, coach, and explain decisions in real time.</p>
+      <p><code>Kotlin</code> <code>Ktor</code> <code>React</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>WebSockets</code> <code>MCP</code></p>
+      <p><sub>Virtual chips only · no real money</sub></p>
+      <p>
+        <a href="https://banca-xico.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-6366F1?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+        <a href="https://github.com/xicoooooo/banca"><img src="https://img.shields.io/badge/Repository-0F172A?style=flat-square&logo=github&logoColor=white" alt="Repository" /></a>
+      </p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🎲 Chelas Multiplayer Poker Dice</h3>
