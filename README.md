@@ -219,7 +219,7 @@ I'm a software developer with a **BSc in Computer Science and Engineering from I
       <b>Artificial Intelligence Fundamentals</b><br />
       <sub>IBM SkillsBuild · Certificate · November 29, 2026</sub><br /><br />
       Foundational concepts in Artificial Intelligence, including Machine Learning, Deep Learning, Generative AI, AI Ethics, and AI career pathways.<br />
-      <a href="https://www.credly.com/badges/f73a63e5-542a-403a-a386-fc175dacbd0a">Verify credential</a>
+      <a href="[https://www.credly.com/badges/f73a63e5-542a-403a-a386-fc175dacbd0a](https://www.credly.com/badges/f73a63e5-542a-403a-a386-fc175dacbd0a/public_url)">Verify credential</a>
     </td>
   </tr>
 </table>
